@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Hansief', sans-serif;
+    font-family: 'Inter', sans-serif;
+}
+
+.top-bar {
+    max-width: 1920px;
+    width: 100%;
+}
+
+.container {
+    width: 87%;
+    margin: 0 auto;
+}
+
+.top-bar-ineer {
+    padding: 8px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.top-bar-ineer .number {
+    display: flex;
+    gap: 8px;
+}
+
+.top-bar-ineer .number .logo img {
+    width: 28px;
+    height: 24px;
+}
+
+.top-bar-ineer .number .logo P {
+    font-size: 16px;
+    font-weight: 600;
+    font-family: 'Public Sans', sans-serif;
+    color: #222222;
+}
+
+.top-bar-p {
+    font-weight: 500;
+    font-size: 16px;
+    color: #222222;
+    text-transform: uppercase;
+}
+
+.top-bar .icon {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.top-bar .icon p {
+    font-weight: 400;
+    font-size: 14px;
+    color: #222222;
+}
+
+.top-bar .icon ul {
+    display: flex;
+    list-style: none;
+    gap: 13px;
+}
+
+.top-bar .icon ul img {
+    width: 17px;
+    height: 17px;
+}
+
+header {
+    background-color: #222222;
+}
+
+.header-ineer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 0px;
+}
+
+.header-logo a img {
+    text-decoration: none;
+    width: 172px;
+    height: 44px;
+}
+
+.header-ineer .nav-bar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-ineer .nav-bar li {
+    list-style: none;
+}
+
+.header-ineer .nav-bar a {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    font-family: 'Public Sans', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.header-ineer .nav-bar a:active {
+    color: #2EB4E6;
+}
+
+.header-ineer .nav-bar .active {
+    color: #2EB4E6;
+}
+
+.header-icon {
+    display: flex;
+    gap: 14px;
+}
+
+.header-icon img {
+    width: 44px;
+    height: 44px;
+}
+
+.hero {
+    background-color: #141414;
+}
+
+.hero-ineer {
+    padding: 100px 0px;
+}
+
+.hero-ineer h2 {
+    font-family: 'Public Sans', sans-serif;
+    font-weight: 700;
+    color: #FFFFFF;
+    font-size: 40px;
+    text-transform: capitalize;
+}
+
+.hero-ineer p {
+    font-family: 'Public Sans', sans-serif;
+    font-weight: 400;
+    padding-top: 10px;
+    color: #FFFFFF;
+    font-size: 18px;
+}
+
+.hero-ineer h3 {
+    font-family: 'Public Sans', sans-serif;
+    font-weight: 700;
+    color: #FFFFFF;
+    font-size: 40px;
+    text-transform: capitalize;
+    padding-top: 40px;
+}
+
+.sign {
+    background-color: #2EB4E6;
+}
+
+.sign-ineer {
+    padding: 34px 55px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.sign-ineer h4 {
+    font-family: Barlow Condensed;
+    font-weight: 700;
+    font-size: 24px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+
+.sign-ineer p {
+    color: #FFFFFF;
+    font-family: Barlow Condensed;
+    font-weight: 400;
+    font-size: 20px;
+    padding-top: 5px;
+}
+
+.sign input {
+    font-family: Barlow Condensed;
+    font-weight: 400;
+    font-size: 20px;
+    color: #222222;
+    padding: 18px 0px 18px 5px;
+    border-radius: 8px;
+    width: 500px;
+    outline: none;
+    border: none;
+}
+
+.sign .submit {
+    width: 55px;
+    padding: 19px 10px;
+    font-size: 16px;
+    background-color: #141414;
+    color: #FFFFFF;
+}
+
+.footer {
+    background-color: #141414;
+}
+
+.containers {
+    width: 72%;
+    margin: 0 auto;
+}
+
+.footer-ineer {
+    display: flex;
+    padding: 40px 0px;
+    justify-content: space-between;
+    gap: 30px;
+    border-bottom: 1px solid #ACACAC;
+}
+
+.footer-ineer .left {
+    width: 25%;
+}
+
+.footer-ineer .left h5 {
+    font-family: Barlow Condensed;
+    font-weight: 500;
+    font-size: 24px;
+    color: #FFFFFF;
+}
+
+.footer-ineer .left ul li a {
+    font-family: Barlow Condensed;
+    font-weight: 400;
+    color: #ACACAC;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.footer-ineer .left ul li {
+    padding-top: 10px;
+}
+
+.copy-right {
+    background-color: #141414;
+}
+
+.copy-right p {
+    font-family: Barlow Condensed;
+    font-weight: 500;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 27px 0px;
+}
+.bottom-bar{
+    background-color: rgba(28, 28, 28, 1);
+}
+.bottom-bar-ineer{
+    padding: 15px 0px;
+    display: flex;
+    gap: 10px;
+}
+.bottom-bar-ineer a{
+    color: #FFFFFF;
+    text-decoration: none;
+    font-family: Barlow Condensed;
+font-weight: 400;
+font-size: 22px;
+text-transform: uppercase;
+}
+.bottom-bar-ineer .actives{
+    color: #2EB4E6;
+}
